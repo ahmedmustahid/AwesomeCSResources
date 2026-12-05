@@ -264,6 +264,7 @@ A curated collection of computer science books, interactive courses, technical a
 - [OCaml Programming: Correct + Efficient + Beautiful from Cornell](https://cs3110.github.io/textbook/cover.html)
 - [The Art of Functional Programming](https://pragprog.com/titles/d-qtmart/the-art-of-functional-programming/)
 - [Functional Programming in Scala, Second Edition](https://www.manning.com/books/functional-programming-in-scala-second-edition)
+- [Learn You A Haskell](https://learnyouahaskell.github.io/introduction.html)
 
 ---
 
