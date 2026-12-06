@@ -138,6 +138,7 @@ A curated collection of computer science books, interactive courses, technical a
 ## Operating Systems & Linux
 
 - [Writing an OS in Rust (Philipp Oppermann)](https://os.phil-opp.com/)
+- [Modern Operating System](https://daidong.github.io/mos-book/)
 - [rCore-Tutorial-Book-v3 (OS in Rust for RISC-V)](https://rcore-os.cn/rCore-Tutorial-Book-v3/)
 - [Linux Inside](https://0xax.gitbooks.io/linux-insides/content/)
 - [Linux From Scratch Project Homepage](https://www.linuxfromscratch.org/lfs/)
