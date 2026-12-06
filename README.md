@@ -347,6 +347,7 @@ A curated collection of computer science books, interactive courses, technical a
 
 ## Security & Systems Security
 
+- [The Joy of Cryptography](https://joyofcryptography.com/)
 - [CSE523: System Security (Stony Brook / dreamking60)](https://github.com/dreamking60/CSE523_SystemSecurity)
 - [CyLab Security Academy - Get Started](https://learn.cylabacademy.org/get-started)
 - [セキュリティの勉強になるサイト138選 (138 Curated Security Learning Websites - 2026 Edition)](https://qiita.com/Nakanishi_RareTECH/items/16fd0b847aa68c152e00)
