@@ -250,6 +250,7 @@ A curated collection of computer science books, interactive courses, technical a
 
 ### JavaScript & TypeScript
 
+- [The Modern JavaScript Tutorial](https://javascript.info/)
 - [Exploring JavaScript (ES2025 Edition)](https://exploringjs.com/js/book/index.html)
 - [TypeScript for the New Programmer (TypeScript Handbook)](https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html)
 - [The JavaScript Way](https://thejsway.net/)
