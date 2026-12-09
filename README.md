@@ -52,9 +52,17 @@ A curated collection of computer science books, interactive courses, technical a
 ### Specialized Domains
 
 - [Computer Vision: Algorithms and Applications (2nd Edition)](https://szeliski.org/Book/)
-- [RLHF book - Nathan Lambert](https://rlhfbook.com/)
-- [Reinforcement Learning - Matthew Landers](https://mattlanders.net/about-rl.html)
 - [AI Agents in Depth](https://bojieli.github.io/ai-agent-book/book-en/introduction/)
+
+#### Reinforcement Learning
+
+- [RLHF book - Nathan Lambert](https://rlhfbook.com/)
+- [RL Handbook](https://rl-handbook.com/)
+- [Deep Reinforcement Learning](https://julien-vitay.net/deeprl/)
+- [Reinforcement Learning Visualizations](https://lily-feng.github.io/Reinforcement-Learning/)
+- [Sutton-Barto Notes](https://chizkidd.github.io/rl-sutton-barto-notes/)
+- [Reinforcement Learning: Theory and Python Implementation](https://zhiqingxiao.github.io/rl-book/)
+- [Reinforcement Learning - Matthew Landers](https://mattlanders.net/about-rl.html)
 
 ### Production & Systems
 
