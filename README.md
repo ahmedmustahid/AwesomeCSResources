@@ -213,6 +213,8 @@ A curated collection of computer science books, interactive courses, technical a
 
 ## Programming Languages
 
+- [SICP](https://sicp.sourceacademy.org/)
+
 ### Rust
 
 - [Learn Rust (Official Guide)](https://rust-lang.org/learn/)
