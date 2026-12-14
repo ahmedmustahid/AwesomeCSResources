@@ -56,6 +56,7 @@ A curated collection of computer science books, interactive courses, technical a
 
 #### Reinforcement Learning
 
+- [Reinforcement Learning from Verifiable Rewards](https://rlvrbook.com/)
 - [RLHF book - Nathan Lambert](https://rlhfbook.com/)
 - [RL Handbook](https://rl-handbook.com/)
 - [Deep Reinforcement Learning](https://julien-vitay.net/deeprl/)
