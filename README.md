@@ -161,6 +161,7 @@ A curated collection of computer science books, interactive courses, technical a
 
 ## Computer Architecture & Hardware
 
+- [MIT- Computation Structures](https://computationstructures.org/)
 - [Computing Systems Organization (Carl Burch)](https://www.cburch.com/cso/)
 - [Systems Inside-Assembly](https://0xax.dev/books/asm/)
 - [Dive into Systems](https://diveintosystems.org/book/index.html)
