@@ -205,6 +205,7 @@ A curated collection of computer science books, interactive courses, technical a
 
 ## Theoretical Computer Science, Logic & Mathematics
 
+- [Complex Analysis: Russell W. Howell, John H. Mathews](https://complexanalysis.org/web/root-1-2-2.html)
 - [Introduction to Theoretical Computer Science (Boaz Barak)](https://introtcs.org/public/)
 - [Logic for Programmers](https://logicforprogrammers.com/)
 - [Visual Differential Geometry and Forms: A Mathematical Drama in Five Acts (Tristan Needham)](https://www.amazon.com/gp/product/0691203709/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0691203709&linkCode=as2&tag=visualcomplexana&linkId=29b5cb72bd6450496fa1a3443b9ee713)
