@@ -79,6 +79,8 @@ A curated collection of computer science books, interactive courses, technical a
 
 ### GPU Programming & CUDA
 
+- [Inside NVIDIA GPUs](https://www.aleksagordic.com/blog/matmul)
+- [Before GPU Engineering](https://before-gpu-engineering.github.io/BEFORE-GPU-ENGINEERING/toc.html)
 - [Modern GPU Programming For MLSys](https://mlc.ai/modern-gpu-programming-for-mlsys/)
 - [100 Days of CUDA](https://pavelsimo.github.io/100-days-of-cuda/)
 - [GPU Glossary (Modal)](https://modal.com/gpu-glossary)
@@ -205,6 +207,12 @@ A curated collection of computer science books, interactive courses, technical a
 
 ## Theoretical Computer Science, Logic & Mathematics
 
+- [Differential Geometry: A scenic Route](https://github.com/abogatskiy/Geometry-Scenic-Intro)
+- [Discreet Mathematics](https://discrete.openmathbooks.org/dmoi4.html)
+- [Fundamentals of Numerical Computation](https://fncbook.com/)
+- [Geometric Deep Learning](https://geometricdeeplearning.com/book/)
+- [Convex Optimization](https://stanford.edu/~boyd/cvxbook/)
+- [Topology without Tears](https://www.topologywithouttears.net/)
 - [Complex Analysis: Russell W. Howell, John H. Mathews](https://complexanalysis.org/web/root-1-2-2.html)
 - [Introduction to Theoretical Computer Science (Boaz Barak)](https://introtcs.org/public/)
 - [Logic for Programmers](https://logicforprogrammers.com/)
