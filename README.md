@@ -209,6 +209,7 @@ A curated collection of computer science books, interactive courses, technical a
 ## Theoretical Computer Science, Logic & Mathematics
 
 - [Differential Geometry: A scenic Route](https://github.com/abogatskiy/Geometry-Scenic-Intro)
+- [A Programmer's Introduction to Mathematics](https://pimbook.org/)
 - [Discreet Mathematics](https://discrete.openmathbooks.org/dmoi4.html)
 - [Fundamentals of Numerical Computation](https://fncbook.com/)
 - [Geometric Deep Learning](https://geometricdeeplearning.com/book/)
